@@ -14,19 +14,19 @@
                         <h3 class="font-weight-bold text-light">START</h3>
                         <hr class="bg-light" />
                         <span class="text-nowrap text-light">od <label class="lead font-weight-bold">{{
-                            convertAndFormat(prices.start.min_mo_price) }}</label> mesečno</span>
+                            formatPrice(prices.start.min_mo_price) }}</label> mesečno</span>
                     </th>
                     <th class="text-center" style="width:20%">
                         <h3 class="font-weight-bold text-light">STANDARD</h3>
                         <hr class="bg-light" />
                         <span class="text-nowrap text-light">od <label class="lead font-weight-bold">{{
-                            convertAndFormat(prices.standard.min_mo_price) }}</label> mesečno</span>
+                            formatPrice(prices.standard.min_mo_price) }}</label> mesečno</span>
                     </th>
                     <th class="text-center" style="width:20%">
                         <h3 class="font-weight-bold text-light">PREMIUM</h3>
                         <hr class="bg-light" />
                         <span class="text-nowrap text-light">od <label class="lead font-weight-bold">{{
-                            convertAndFormat(prices.premium.min_mo_price) }}</label> mesečno</span>
+                            formatPrice(prices.premium.min_mo_price) }}</label> mesečno</span>
                     </th>
                 </tr>
                 <tr>
@@ -38,9 +38,9 @@
                                 organizacije ili ustanove) imaju pristup zajedničkoj bazi podataka.<br />
                                 Pravo na dodatne licence imaju samo pravna lica, korisnici <strong>STANDARD</strong> ili
                                 <strong>PREMIUM</strong> paketa.<br />
-                                Cena dodatne licence iznosi {{ convertAndFormat(prices.additionalUsers.regularPrice) }}
+                                Cena dodatne licence iznosi {{ formatPrice(prices.additionalUsers.regularPrice) }}
                                 / god.
-                                (obrazovne ustanove: {{ convertAndFormat(prices.additionalUsers.studentPrice) }} /
+                                (obrazovne ustanove: {{ formatPrice(prices.additionalUsers.studentPrice) }} /
                                 god.).
                             </em>
                         </p>
@@ -53,9 +53,9 @@
                             <em class="small">
                                 * dodatna licenca:
                                 <br />
-                                {{ convertAndFormat(prices.additionalUsers.regularPrice) }} / god.
+                                {{ formatPrice(prices.additionalUsers.regularPrice) }} / god.
                                 <br />
-                                (škole: {{ convertAndFormat(prices.additionalUsers.studentPrice) }} / god.)
+                                (škole: {{ formatPrice(prices.additionalUsers.studentPrice) }} / god.)
                             </em>
                         </div>
                     </td>
@@ -855,32 +855,32 @@
                     <td class="text-center">
                         <h3 class="font-weight-bold text-light">START</h3>
                         <div class="text-nowrap">
-                            od <span class="lead font-weight-bold">{{ convertAndFormat(prices.start.min_mo_price) }}</span>
+                            od <span class="lead font-weight-bold">{{ formatPrice(prices.start.min_mo_price) }}</span>
                             mesečno
                         </div>
                         <hr class="bg-light" />
                         <div class="text-left">
                             <div class="text-nowrap">
-                                1 mesec - <span class="font-weight-bold">{{ convertAndFormat(prices.start.mo_1) }}</span>
+                                1 mesec - <span class="font-weight-bold">{{ formatPrice(prices.start.mo_1) }}</span>
                             </div>
                             <div class="text-nowrap">
-                                3 meseca - <span class="font-weight-bold">{{ convertAndFormat(prices.start.mo_3) }}</span>
+                                3 meseca - <span class="font-weight-bold">{{ formatPrice(prices.start.mo_3) }}</span>
                                 (-10%)
                             </div>
                             <div class="text-nowrap">
-                                6 meseci - <span class="font-weight-bold">{{ convertAndFormat(prices.start.mo_6) }}</span>
+                                6 meseci - <span class="font-weight-bold">{{ formatPrice(prices.start.mo_6) }}</span>
                                 (-20%)
                             </div>
                             <div class="text-nowrap">
-                                1 godina - <span class="font-weight-bold">{{ convertAndFormat(prices.start.yr_1) }}</span>
+                                1 godina - <span class="font-weight-bold">{{ formatPrice(prices.start.yr_1) }}</span>
                                 (-30%)
                             </div>
                             <div class="text-nowrap">
-                                2 godine - <span class="font-weight-bold">{{ convertAndFormat(prices.start.yr_2) }}</span>
+                                2 godine - <span class="font-weight-bold">{{ formatPrice(prices.start.yr_2) }}</span>
                                 (-40%)
                             </div>
                             <div class="text-nowrap">
-                                3 godine - <span class="font-weight-bold">{{ convertAndFormat(prices.start.yr_3) }}</span>
+                                3 godine - <span class="font-weight-bold">{{ formatPrice(prices.start.yr_3) }}</span>
                                 (-50%)
                             </div>
                         </div>
@@ -893,32 +893,32 @@
                     <td class="text-center">
                         <h3 class="font-weight-bold text-light">STANDARD</h3>
                         <div class="text-nowrap">
-                            od <span class="lead font-weight-bold">{{ convertAndFormat(prices.standard.min_mo_price)
+                            od <span class="lead font-weight-bold">{{ formatPrice(prices.standard.min_mo_price)
                             }}</span> mesečno
                         </div>
                         <hr class="bg-light" />
                         <div class="text-left">
                             <div class="text-nowrap">
-                                1 mesec - <span class="font-weight-bold">{{ convertAndFormat(prices.standard.mo_1) }}</span>
+                                1 mesec - <span class="font-weight-bold">{{ formatPrice(prices.standard.mo_1) }}</span>
                             </div>
                             <div class="text-nowrap">
-                                3 meseca - <span class="font-weight-bold">{{ convertAndFormat(prices.standard.mo_3)
+                                3 meseca - <span class="font-weight-bold">{{ formatPrice(prices.standard.mo_3)
                                 }}</span> (-10%)
                             </div>
                             <div class="text-nowrap">
-                                6 meseci - <span class="font-weight-bold">{{ convertAndFormat(prices.standard.mo_6)
+                                6 meseci - <span class="font-weight-bold">{{ formatPrice(prices.standard.mo_6)
                                 }}</span> (-20%)
                             </div>
                             <div class="text-nowrap">
-                                1 godina - <span class="font-weight-bold">{{ convertAndFormat(prices.standard.yr_1)
+                                1 godina - <span class="font-weight-bold">{{ formatPrice(prices.standard.yr_1)
                                 }}</span> (-30%)
                             </div>
                             <div class="text-nowrap">
-                                2 godine - <span class="font-weight-bold">{{ convertAndFormat(prices.standard.yr_2)
+                                2 godine - <span class="font-weight-bold">{{ formatPrice(prices.standard.yr_2)
                                 }}</span> (-40%)
                             </div>
                             <div class="text-nowrap">
-                                3 godine - <span class="font-weight-bold">{{ convertAndFormat(prices.standard.yr_3)
+                                3 godine - <span class="font-weight-bold">{{ formatPrice(prices.standard.yr_3)
                                 }}</span> (-50%)
                             </div>
                         </div>
@@ -931,32 +931,32 @@
                     <td class="text-center">
                         <h3 class="font-weight-bold text-light">PREMIUM</h3>
                         <div class="text-nowrap">
-                            od <span class="lead font-weight-bold">{{ convertAndFormat(prices.premium.min_mo_price)
+                            od <span class="lead font-weight-bold">{{ formatPrice(prices.premium.min_mo_price)
                             }}</span> mesečno
                         </div>
                         <hr class="bg-light" />
                         <div class="text-left">
                             <div class="text-nowrap">
-                                1 mesec - <span class="font-weight-bold">{{ convertAndFormat(prices.premium.mo_1) }}</span>
+                                1 mesec - <span class="font-weight-bold">{{ formatPrice(prices.premium.mo_1) }}</span>
                             </div>
                             <div class="text-nowrap">
-                                3 meseca - <span class="font-weight-bold">{{ convertAndFormat(prices.premium.mo_3) }}</span>
+                                3 meseca - <span class="font-weight-bold">{{ formatPrice(prices.premium.mo_3) }}</span>
                                 (-10%)
                             </div>
                             <div class="text-nowrap">
-                                6 meseci - <span class="font-weight-bold">{{ convertAndFormat(prices.premium.mo_6) }}</span>
+                                6 meseci - <span class="font-weight-bold">{{ formatPrice(prices.premium.mo_6) }}</span>
                                 (-20%)
                             </div>
                             <div class="text-nowrap">
-                                1 godina - <span class="font-weight-bold">{{ convertAndFormat(prices.premium.yr_1) }}</span>
+                                1 godina - <span class="font-weight-bold">{{ formatPrice(prices.premium.yr_1) }}</span>
                                 (-30%)
                             </div>
                             <div class="text-nowrap">
-                                2 godine - <span class="font-weight-bold">{{ convertAndFormat(prices.premium.yr_2) }}</span>
+                                2 godine - <span class="font-weight-bold">{{ formatPrice(prices.premium.yr_2) }}</span>
                                 (-40%)
                             </div>
                             <div class="text-nowrap">
-                                3 godine - <span class="font-weight-bold">{{ convertAndFormat(prices.premium.yr_3) }}</span>
+                                3 godine - <span class="font-weight-bold">{{ formatPrice(prices.premium.yr_3) }}</span>
                                 (-50%)
                             </div>
                         </div>
@@ -979,13 +979,13 @@
             neznatno varirati u zavisnosti od srednjeg kursa evra na dan porudžbine.
         </p>
 
-        <div class="alert alert-info my-3" role="alert">
+        <!-- <div class="alert alert-info my-3" role="alert">
             Svi podaci uneti u aplikaciju (klijenti, recepti, jelovnici, namirnice i ostalo)
             čuvaju se najmanje 1 godinu nakon isteka višegodišnje pretplate, odnosno najmanje 1 mesec nakon isteka
             mesečne, tromesečne i polugodišnje pretplate. Nakon isteka pretplate, korisnički nalog se deaktivira – većina
             funkcionalnosti u programu biće onemogućena – ali nalog i svi podaci neće biti obrisani dok traje navedeni
             period.
-        </div>
+        </div> -->
 
         <!-- <div class="pt-3">
         <h3>Dodatne usluge:</h3>
@@ -1018,6 +1018,7 @@
   
 <script>
 import { prices } from "../config/prices";
+import { getExchangeRate, convertAndFormat} from '@/services/exchangeRate';
 export default {
     metaInfo: {
         titleTemplate: "%s | Paketi",
@@ -1032,17 +1033,15 @@ export default {
     data() {
         return {
             prices,
-            sharingRecipesCount: '+900'
+            sharingRecipesCount: '+1100'
         };
     },
+    async mounted() {
+        await getExchangeRate();
+    },
     methods: {
-        convertAndFormat(value) {
-            const rsd = value * prices.conversionRate;
-            return new Intl.NumberFormat('sr-RS', {
-                style: 'currency',
-                currency: prices.currency,
-                minimumFractionDigits: 2
-            }).format(rsd);
+        formatPrice(value) {
+            return convertAndFormat(value);
         }
     }
 };

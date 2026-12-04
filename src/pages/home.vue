@@ -308,7 +308,7 @@
                             <div class="card-body pt-2">
                                 <div class="p-2 pb-4">
                                     <span class="text-nowrap"><label class="lead font-weight-bold">{{
-                                        convertAndFormat(prices.demo.min_mo_price) }}</label></span>
+                                        formatPrice(prices.demo.min_mo_price) }}</label></span>
                                     <hr class="m-0" />
                                 </div>
                                 <div>
@@ -348,7 +348,7 @@
                             <div class="card-body pt-2">
                                 <div class="p-2 pb-4 text-center">
                                     <span class="text-nowrap">od <label class="lead font-weight-bold">{{
-                                        convertAndFormat(prices.start.min_mo_price) }}</label> mesečno</span>
+                                        formatPrice(prices.start.min_mo_price) }}</label> mesečno</span>
                                     <hr class="m-0" />
                                 </div>
                                 <div>
@@ -389,7 +389,7 @@
                                 <div class="p-2 pb-4">
                                     <span class="text-nowrap"></span>
                                     <span class="text-nowrap">od <label class="lead font-weight-bold">{{
-                                        convertAndFormat(prices.standard.min_mo_price) }}</label> mesečno</span>
+                                        formatPrice(prices.standard.min_mo_price) }}</label> mesečno</span>
                                     <hr class="m-0" />
                                 </div>
                                 <div>
@@ -432,7 +432,7 @@
                             <div class="card-body pt-2">
                                 <div class="p-2 pb-4">
                                     <span class="text-nowrap">od <label class="lead font-weight-bold">{{
-                                        convertAndFormat(prices.premium.min_mo_price) }}</label> mesečno</span>
+                                        formatPrice(prices.premium.min_mo_price) }}</label> mesečno</span>
                                     <hr class="m-0" />
                                 </div>
                                 <div>
@@ -478,6 +478,7 @@
 <script>
 import cHeader from "../components/cHeader.vue";
 import { prices } from "../config/prices";
+import { getExchangeRate, convertAndFormat} from '@/services/exchangeRate';
 export default {
     metaInfo() {
         return {
@@ -514,14 +515,12 @@ export default {
     components: {
         cHeader,
     },
+    async mounted() {
+        await getExchangeRate();
+    },
     methods: {
-        convertAndFormat(value) {
-            const rsd = value * prices.conversionRate;
-            return new Intl.NumberFormat('sr-RS', {
-                style: 'currency',
-                currency: prices.currency,
-                minimumFractionDigits: 2
-            }).format(rsd);
+        formatPrice(value) {
+            return convertAndFormat(value);
         }
     }
 };

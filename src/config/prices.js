@@ -5,6 +5,6 @@ export const prices = {
     premium: { mo_1: 32.00, mo_3: 86.40, mo_6: 153.60, yr_1: 268.80, yr_2: 460.80, yr_3: 576.00, min_mo_price: 16.00  },
     additionalUsers: { regularPrice: 100.00, studentPrice: 10.00 },
     currency: 'RSD',
-    conversionRate: 117.65,
+    conversionRate: 117.64,
     discount: { perc: 0, validTo: '21.04.2026' }
 }
